@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion E-commerce Product Page</title>
+    <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+    <style>
+        body{
+            height: 100vh;
+        display: flex;
+            margin: 0; padding: 0;
+        }
+        #flex-container {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            font-family: 'Montserrat';
+            box-sizing: border-box;
+        }
+
+        .left-content {
+            flex: 50%;
+            display: flex;
+            width: 100%;
+            gap: 5px;
+        }
+
+        .main-image {
+            width: 70%;
+        }
+
+        .main-image img {
+            width: 100%;
+            height: 100%;
+            
+        }
+
+        .thumbnails {
+            width: 30%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 5px
+        }
+
+        .thumbnails img {
+            height: 25% ;width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* right-content */
+
+        .right-content {
+            height: 100%;
+            width: 50%;
+            margin: 20px;
+            text-align: right;
+        }
+        .details{
+            height: 100%;
+        }
+        .sizes button{
+           font-size: 14px;  padding: 12px;
+           margin: 3px; width:42px;height: 42px;
+           border: 1px solid black;
+        }
+    </style>
+
+    <!-- <style>
+       
+
+
+h1 {
+  font-size: 28px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.color {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+/* Sizes */
+.sizes {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.sizes button {
+  padding: 10px 15px;
+  border: 1px solid #000;
+  background: transparent;
+  cursor: pointer;
+}
+
+.size-guide {
+  font-size: 12px;
+  margin-bottom: 30px;
+  display: inline-block;
+  text-decoration: underline;
+  color: #000;
+}
+
+/* Button */
+.add-to-cart {
+  background: #000;
+  color: #fff;
+  padding: 15px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+    </style> -->
+
+</head>
+
+<body>
+    <div id="flex-container">
+        <div class="left-content">
+            <div class="main-image">
+                <img src="images/image1.png" alt="Main Product">
+            </div>
+
+            <div class="thumbnails">
+                <img  src="images/image2.png" alt="">
+                <img src="images/image3.png" alt="">
+                <img src="images/image4.png" alt="">
+                <img src="images/image5.png" alt="">
+            </div>
+        </div>
+
+
+        <div class="right-content">
+            <div class="details">
+                <div class="top-bar">
+                    <span style="font-size: 14px;">BEGIN SESSION</span>
+                    <img src="images/Card.png" width="20px" alt="">
+                </div>
+
+                <p style="font-size: 32px;font-weight: bold;margin-top: 50px;">TRACK BUTTONS</p>
+                <p style="font-size: 22px; line-height: 15px;" class="price">$ 199,99</p>
+
+                <p class="color" style="line-height: 5px;font-size: 14px;color: #828282;">IVORY WHITE | 7272/337</p>
+
+                <p class="description" style="font-size: 18px;font-size: 18px; ">
+                    We work with our suppliers, workers, unions and <br> international bodies to
+                    develop a supply chain where human <br> rights are promoted and respected,
+                    contributing to the <br> United Nations Sustainable Development Goals.
+                </p>
+
+                <!-- Sizes -->
+                <div class="sizes">
+                    <button>EP</button>
+                    <button>P</button>
+                    <button>M</button>
+                    <button>G</button>
+                    <button>EG</button>
+                </div>
+
+                <a href="#" class="size-guide" style="font-size: 12px; text-decoration: underline; line-height: 50px;" >SIZE GUIDE</a> <br>
+
+                <button class="add-to-cart" style="font-size: 18px;padding: 22px 115px 22px 115px; background-color: black; color: white;">ADD TO BAG</button>
+
+                <div class="extra">
+                    <p style="font-size: 12px;">ADD TO FAVORITES <br>CALCULATE SHIPPING AND DELIVERY</p>
+                    
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
